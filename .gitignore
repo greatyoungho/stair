@@ -1,0 +1,12 @@
+# Android / IDE
+.gradle/
+local.properties
+*.iml
+.idea/
+
+# Build output
+app/build/
+build/
+*.class
+*.dex
+*.apk.idsig
